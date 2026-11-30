@@ -5243,28 +5243,10 @@
                     {
                         "nombre": "Default",
                         "tipo": "AP/T",
-                        "penetracion_mm": [
-                            13,
-                            10,
-                            5,
-                            12,
-                            9,
-                            5,
-                            7,
-                            6,
-                            3,
-                            3,
-                            3,
-                            1,
-                            2,
-                            1,
-                            1,
-                            0,
-                            0,
-                            0
-                        ],
+                        "penetracion_mm": [],
+                        "masa_explosivo": null,
                         "masa_total": null,
-                        "masa_explosivo": null
+                        "velocidad_bala": null
                     }
                 ]
             },
@@ -18940,28 +18922,10 @@
                     {
                         "nombre": "Default",
                         "tipo": "API-T/I/AP/API-T",
-                        "penetracion_mm": [
-                            31,
-                            23,
-                            12,
-                            29,
-                            21,
-                            11,
-                            21,
-                            16,
-                            8,
-                            14,
-                            12,
-                            6,
-                            9,
-                            8,
-                            4,
-                            6,
-                            6,
-                            3
-                        ],
+                        "penetracion_mm": [],
+                        "masa_explosivo": null,
                         "masa_total": null,
-                        "masa_explosivo": null
+                        "velocidad_bala": null
                     }
                 ]
             },
@@ -132323,10 +132287,28 @@
                     {
                         "nombre": "Default",
                         "tipo": "API-T/I/AP/API-T",
-                        "penetracion_mm": [],
-                        "masa_explosivo": null,
+                        "penetracion_mm": [
+                            31,
+                            23,
+                            12,
+                            29,
+                            21,
+                            11,
+                            21,
+                            16,
+                            8,
+                            14,
+                            12,
+                            6,
+                            9,
+                            8,
+                            4,
+                            6,
+                            6,
+                            3
+                        ],
                         "masa_total": null,
-                        "velocidad_bala": null
+                        "masa_explosivo": null
                     }
                 ]
             },
@@ -174831,28 +174813,10 @@
                     {
                         "nombre": "Default",
                         "tipo": "AP/T",
-                        "penetracion_mm": [
-                            13,
-                            10,
-                            5,
-                            12,
-                            9,
-                            5,
-                            7,
-                            6,
-                            3,
-                            3,
-                            3,
-                            1,
-                            2,
-                            1,
-                            1,
-                            0,
-                            0,
-                            0
-                        ],
+                        "penetracion_mm": [],
+                        "masa_explosivo": null,
                         "masa_total": null,
-                        "masa_explosivo": null
+                        "velocidad_bala": null
                     }
                 ]
             },
@@ -196303,6 +196267,159 @@
                     {
                         "nombre": "Default",
                         "tipo": "AP/AP/AP-T",
+                        "penetracion_mm": [
+                            13,
+                            10,
+                            5,
+                            12,
+                            9,
+                            5,
+                            7,
+                            6,
+                            3,
+                            3,
+                            3,
+                            1,
+                            2,
+                            1,
+                            1,
+                            0,
+                            0,
+                            0
+                        ],
+                        "masa_total": null,
+                        "masa_explosivo": null
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "nombre": "Ikv 91",
+        "imagen_local": "imagenes/Ikv_91.jpg",
+        "rol": "Light tank",
+        "nacion": "Sweden",
+        "rating_arcade": 7.3,
+        "rating_realista": 8.0,
+        "tripulacion": 4,
+        "visibilidad": 84,
+        "peso": 16.3,
+        "blindaje_chasis": 12,
+        "blindaje_chasis_lateral": 12,
+        "blindaje_chasis_trasero": 8,
+        "blindaje_torreta": 8,
+        "blindaje_torreta_lateral": 12,
+        "blindaje_torreta_trasero": 12,
+        "velocidad_adelante_arcade": 71,
+        "velocidad_atras_arcade": 13,
+        "relacion_potencia_peso": 38.7,
+        "velocidad_adelante_realista": 64,
+        "velocidad_atras_realista": 11,
+        "relacion_potencia_peso_realista": 20.2,
+        "angulo_depresion": 10,
+        "angulo_elevacion": 15,
+        "recarga": 6.0,
+        "cadencia": 10.0,
+        "cargador": 1,
+        "municion_total": 59,
+        "rotacion_torreta_horizontal_arcade": 47.1,
+        "rotacion_torreta_vertical_arcade": 52.5,
+        "rotacion_torreta_horizontal_realista": 25.0,
+        "rotacion_torreta_vertical_realista": 15.0,
+        "armamento": {
+            "90 mm kan Ikv 91 cannon": {
+                "municiones": [
+                    {
+                        "nombre": "slpsgr m/72",
+                        "tipo": "HEATFS",
+                        "penetracion_mm": [
+                            400,
+                            346,
+                            200,
+                            400,
+                            346,
+                            200,
+                            400,
+                            346,
+                            200,
+                            400,
+                            346,
+                            200,
+                            400,
+                            346,
+                            200,
+                            400,
+                            346,
+                            200
+                        ],
+                        "masa_total": 4500.0,
+                        "velocidad_bala": 825,
+                        "masa_explosivo": 600.0
+                    },
+                    {
+                        "nombre": "slsgr m/72",
+                        "tipo": "HE",
+                        "penetracion_mm": [
+                            9,
+                            9,
+                            4,
+                            9,
+                            9,
+                            4,
+                            8,
+                            8,
+                            3,
+                            7,
+                            7,
+                            3,
+                            6,
+                            6,
+                            3,
+                            5,
+                            5,
+                            2
+                        ],
+                        "masa_total": 6700.0,
+                        "velocidad_bala": 600,
+                        "masa_explosivo": 1500.0
+                    }
+                ]
+            },
+            "7.62 mm ksp m/39B machine gun": {
+                "municiones": [
+                    {
+                        "nombre": "Default",
+                        "tipo": "AP/AP/T",
+                        "penetracion_mm": [
+                            13,
+                            10,
+                            5,
+                            12,
+                            9,
+                            5,
+                            7,
+                            6,
+                            3,
+                            3,
+                            3,
+                            1,
+                            2,
+                            1,
+                            1,
+                            0,
+                            0,
+                            0
+                        ],
+                        "masa_total": null,
+                        "masa_explosivo": null
+                    }
+                ]
+            },
+            "7.62 mm ksp m/39B machine gun (coaxial)": {
+                "municiones": [
+                    {
+                        "nombre": "Default",
+                        "tipo": "AP/AP/T",
                         "penetracion_mm": [
                             13,
                             10,
