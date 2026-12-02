@@ -5861,28 +5861,10 @@
                     {
                         "nombre": "Default",
                         "tipo": "AP/T",
-                        "penetracion_mm": [
-                            13,
-                            10,
-                            5,
-                            12,
-                            9,
-                            5,
-                            7,
-                            6,
-                            3,
-                            3,
-                            3,
-                            1,
-                            2,
-                            1,
-                            1,
-                            0,
-                            0,
-                            0
-                        ],
+                        "penetracion_mm": [],
+                        "masa_explosivo": null,
                         "masa_total": null,
-                        "masa_explosivo": null
+                        "velocidad_bala": null
                     }
                 ]
             },
@@ -23607,28 +23589,10 @@
                     {
                         "nombre": "Default",
                         "tipo": "API-T/I/AP/API-T",
-                        "penetracion_mm": [
-                            31,
-                            23,
-                            12,
-                            29,
-                            21,
-                            11,
-                            21,
-                            16,
-                            8,
-                            14,
-                            12,
-                            6,
-                            9,
-                            8,
-                            4,
-                            6,
-                            6,
-                            3
-                        ],
+                        "penetracion_mm": [],
+                        "masa_explosivo": null,
                         "masa_total": null,
-                        "masa_explosivo": null
+                        "velocidad_bala": null
                     }
                 ]
             },
@@ -103072,28 +103036,10 @@
                     {
                         "nombre": "Default",
                         "tipo": "AP/T",
-                        "penetracion_mm": [
-                            13,
-                            10,
-                            5,
-                            12,
-                            9,
-                            5,
-                            7,
-                            6,
-                            3,
-                            3,
-                            3,
-                            1,
-                            2,
-                            1,
-                            1,
-                            0,
-                            0,
-                            0
-                        ],
+                        "penetracion_mm": [],
+                        "masa_explosivo": null,
                         "masa_total": null,
-                        "masa_explosivo": null
+                        "velocidad_bala": null
                     }
                 ]
             },
@@ -137757,10 +137703,28 @@
                     {
                         "nombre": "Default",
                         "tipo": "AP/T",
-                        "penetracion_mm": [],
-                        "masa_explosivo": null,
+                        "penetracion_mm": [
+                            13,
+                            10,
+                            5,
+                            12,
+                            9,
+                            5,
+                            7,
+                            6,
+                            3,
+                            3,
+                            3,
+                            1,
+                            2,
+                            1,
+                            1,
+                            0,
+                            0,
+                            0
+                        ],
                         "masa_total": null,
-                        "velocidad_bala": null
+                        "masa_explosivo": null
                     }
                 ]
             },
@@ -141556,6 +141520,186 @@
                         "masa_explosivo": null
                     }
                 ]
+            }
+        }
+    },
+    {
+        "nombre": "T-34-85 (TPO-50)",
+        "imagen_local": "imagenes/T-34-85_(TPO-50).jpg",
+        "rol": "Medium tank",
+        "nacion": "China",
+        "rating_arcade": 5.7,
+        "rating_realista": 5.7,
+        "tripulacion": 5,
+        "visibilidad": 100,
+        "peso": 32.8,
+        "blindaje_chasis": 45,
+        "blindaje_chasis_lateral": 45,
+        "blindaje_chasis_trasero": 45,
+        "blindaje_torreta": 90,
+        "blindaje_torreta_lateral": 75,
+        "blindaje_torreta_trasero": 52,
+        "velocidad_adelante_arcade": 61,
+        "velocidad_atras_arcade": 9,
+        "relacion_potencia_peso": 30.2,
+        "velocidad_adelante_realista": 55,
+        "velocidad_atras_realista": 8,
+        "relacion_potencia_peso_realista": 15.9,
+        "angulo_depresion": 5,
+        "angulo_elevacion": 18,
+        "recarga": 7.4,
+        "cadencia": 8.108108108108107,
+        "cargador": 1,
+        "municion_total": 60,
+        "rotacion_torreta_horizontal_arcade": 47.1,
+        "rotacion_torreta_vertical_arcade": 14.0,
+        "rotacion_torreta_horizontal_realista": 25.0,
+        "rotacion_torreta_vertical_realista": 4.0,
+        "armamento": {
+            "85 mm ZIS-S-53 cannon": {
+                "municiones": [
+                    {
+                        "nombre": "BR-365K",
+                        "tipo": "APHE",
+                        "penetracion_mm": [
+                            148,
+                            114,
+                            58,
+                            143,
+                            111,
+                            56,
+                            126,
+                            100,
+                            50,
+                            106,
+                            87,
+                            43,
+                            90,
+                            76,
+                            38,
+                            77,
+                            66,
+                            33
+                        ],
+                        "masa_total": 9200.0,
+                        "velocidad_bala": 792,
+                        "masa_explosivo": 50.0
+                    },
+                    {
+                        "nombre": "O-365K",
+                        "tipo": "HE",
+                        "penetracion_mm": [
+                            19,
+                            18,
+                            8,
+                            18,
+                            18,
+                            8,
+                            17,
+                            17,
+                            7,
+                            16,
+                            16,
+                            7,
+                            15,
+                            14,
+                            6,
+                            14,
+                            13,
+                            6
+                        ],
+                        "masa_total": 9500.0,
+                        "velocidad_bala": 785,
+                        "masa_explosivo": 741.0
+                    },
+                    {
+                        "nombre": "BR-365",
+                        "tipo": "APHEBC",
+                        "penetracion_mm": [
+                            135,
+                            115,
+                            58,
+                            133,
+                            113,
+                            58,
+                            124,
+                            106,
+                            56,
+                            114,
+                            97,
+                            53,
+                            104,
+                            90,
+                            51,
+                            95,
+                            83,
+                            49
+                        ],
+                        "masa_total": 9200.0,
+                        "velocidad_bala": 792,
+                        "masa_explosivo": 164.0
+                    },
+                    {
+                        "nombre": "BR-365P",
+                        "tipo": "APCR",
+                        "penetracion_mm": [
+                            195,
+                            145,
+                            44,
+                            187,
+                            139,
+                            42,
+                            154,
+                            114,
+                            35,
+                            122,
+                            90,
+                            28,
+                            96,
+                            71,
+                            22,
+                            76,
+                            56,
+                            17
+                        ],
+                        "masa_total": 5000.0,
+                        "velocidad_bala": 1050,
+                        "masa_explosivo": null
+                    }
+                ]
+            },
+            "7.62 mm DT machine gun (coaxial)": {
+                "municiones": [
+                    {
+                        "nombre": "Default",
+                        "tipo": "AP-I/API-T",
+                        "penetracion_mm": [
+                            13,
+                            10,
+                            5,
+                            12,
+                            9,
+                            5,
+                            7,
+                            6,
+                            3,
+                            3,
+                            3,
+                            1,
+                            2,
+                            1,
+                            1,
+                            0,
+                            0,
+                            0
+                        ],
+                        "masa_total": null,
+                        "masa_explosivo": null
+                    }
+                ]
+            },
+            "TPO-50 Flamethrower": {
+                "municiones": []
             }
         }
     },
@@ -174831,28 +174975,10 @@
                     {
                         "nombre": "Default",
                         "tipo": "AP/T",
-                        "penetracion_mm": [
-                            13,
-                            10,
-                            5,
-                            12,
-                            9,
-                            5,
-                            7,
-                            6,
-                            3,
-                            3,
-                            3,
-                            1,
-                            2,
-                            1,
-                            1,
-                            0,
-                            0,
-                            0
-                        ],
+                        "penetracion_mm": [],
+                        "masa_explosivo": null,
                         "masa_total": null,
-                        "masa_explosivo": null
+                        "velocidad_bala": null
                     }
                 ]
             },
@@ -211726,53 +211852,1795 @@
         }
     },
     {
-        "nombre": null,
-        "rol": null,
-        "nacion": null,
-        "rating_arcade": null,
-        "rating_realista": null
+        "nombre": "Gal Batash",
+        "imagen_local": "imagenes/Gal_Batash.jpg",
+        "rol": "Medium tank",
+        "nacion": "Israel",
+        "rating_arcade": 9.3,
+        "rating_realista": 9.3,
+        "tripulacion": 4,
+        "visibilidad": 141,
+        "peso": 58.0,
+        "blindaje_chasis": 108,
+        "blindaje_chasis_lateral": 70,
+        "blindaje_chasis_trasero": 40,
+        "blindaje_torreta": 230,
+        "blindaje_torreta_lateral": 49,
+        "blindaje_torreta_trasero": 57,
+        "velocidad_adelante_arcade": 53,
+        "velocidad_atras_arcade": 13,
+        "relacion_potencia_peso": 29.9,
+        "velocidad_adelante_realista": 48,
+        "velocidad_atras_realista": 11,
+        "relacion_potencia_peso_realista": 15.7,
+        "angulo_depresion": 10,
+        "angulo_elevacion": 20,
+        "recarga": 6.7,
+        "cadencia": 8.955223880597014,
+        "cargador": 1,
+        "municion_total": 63,
+        "rotacion_torreta_horizontal_arcade": 42.4,
+        "rotacion_torreta_vertical_arcade": 14.0,
+        "rotacion_torreta_horizontal_realista": 22.5,
+        "rotacion_torreta_vertical_realista": 4.0,
+        "armamento": {
+            "105 mm Sharir cannon": {
+                "municiones": [
+                    {
+                        "nombre": "M152",
+                        "tipo": "HEATFS",
+                        "penetracion_mm": [
+                            400,
+                            346,
+                            200,
+                            400,
+                            346,
+                            200,
+                            400,
+                            346,
+                            200,
+                            400,
+                            346,
+                            200,
+                            400,
+                            346,
+                            200,
+                            400,
+                            346,
+                            200
+                        ],
+                        "masa_total": 10500.0,
+                        "velocidad_bala": 1174,
+                        "masa_explosivo": 970.0
+                    },
+                    {
+                        "nombre": "M156",
+                        "tipo": "HESH",
+                        "penetracion_mm": [
+                            8,
+                            7,
+                            4,
+                            8,
+                            7,
+                            4,
+                            8,
+                            7,
+                            4,
+                            8,
+                            7,
+                            4,
+                            8,
+                            7,
+                            4,
+                            7,
+                            6,
+                            4
+                        ],
+                        "masa_total": 11400.0,
+                        "velocidad_bala": 731,
+                        "masa_explosivo": 2200.0
+                    },
+                    {
+                        "nombre": "M111",
+                        "tipo": "APFSDS",
+                        "penetracion_mm": [
+                            338,
+                            285,
+                            195,
+                            336,
+                            284,
+                            194,
+                            330,
+                            279,
+                            191,
+                            323,
+                            272,
+                            186,
+                            315,
+                            266,
+                            182,
+                            307,
+                            259,
+                            177
+                        ],
+                        "masa_total": 4200.0,
+                        "velocidad_bala": 1455,
+                        "masa_explosivo": null
+                    },
+                    {
+                        "nombre": "M416",
+                        "tipo": "Smoke",
+                        "penetracion_mm": [
+                            3,
+                            3,
+                            1,
+                            3,
+                            3,
+                            1,
+                            3,
+                            3,
+                            1,
+                            3,
+                            3,
+                            1,
+                            3,
+                            3,
+                            1,
+                            3,
+                            3,
+                            1
+                        ],
+                        "masa_total": 11600.0,
+                        "velocidad_bala": 732,
+                        "masa_explosivo": 50.0
+                    },
+                    {
+                        "nombre": "M426",
+                        "tipo": "APFSDS",
+                        "penetracion_mm": [
+                            430,
+                            363,
+                            249,
+                            428,
+                            361,
+                            248,
+                            420,
+                            355,
+                            243,
+                            411,
+                            347,
+                            237,
+                            401,
+                            338,
+                            232,
+                            391,
+                            330,
+                            226
+                        ],
+                        "masa_total": 4400.0,
+                        "velocidad_bala": 1455,
+                        "masa_explosivo": null
+                    }
+                ]
+            },
+            "12.7 mm M2HB machine gun (coaxial)": {
+                "municiones": [
+                    {
+                        "nombre": "Default",
+                        "tipo": "API-T/I/AP/API-T",
+                        "penetracion_mm": [
+                            31,
+                            23,
+                            12,
+                            29,
+                            21,
+                            11,
+                            21,
+                            16,
+                            8,
+                            14,
+                            12,
+                            6,
+                            9,
+                            8,
+                            4,
+                            6,
+                            6,
+                            3
+                        ],
+                        "masa_total": null,
+                        "masa_explosivo": null
+                    }
+                ]
+            },
+            "7.62 mm FN MAG 60-40 machine gun (coaxial)": {
+                "municiones": [
+                    {
+                        "nombre": "Default",
+                        "tipo": "AP/AP/T",
+                        "penetracion_mm": [
+                            13,
+                            10,
+                            5,
+                            12,
+                            9,
+                            5,
+                            7,
+                            6,
+                            3,
+                            3,
+                            3,
+                            1,
+                            2,
+                            1,
+                            1,
+                            0,
+                            0,
+                            0
+                        ],
+                        "masa_total": null,
+                        "masa_explosivo": null
+                    }
+                ]
+            },
+            "2 x 7.62 mm FN MAG 60-40 machine gun": {
+                "municiones": [
+                    {
+                        "nombre": "Default",
+                        "tipo": "AP/AP/T",
+                        "penetracion_mm": [
+                            13,
+                            10,
+                            5,
+                            12,
+                            9,
+                            5,
+                            7,
+                            6,
+                            3,
+                            3,
+                            3,
+                            1,
+                            2,
+                            1,
+                            1,
+                            0,
+                            0,
+                            0
+                        ],
+                        "masa_total": null,
+                        "masa_explosivo": null
+                    }
+                ]
+            }
+        }
     },
     {
-        "nombre": null,
-        "rol": null,
-        "nacion": null,
-        "rating_arcade": null,
-        "rating_realista": null
+        "nombre": "Magach 7C",
+        "imagen_local": "imagenes/Magach_7C.jpg",
+        "rol": "Medium tank",
+        "nacion": "Israel",
+        "rating_arcade": 9.3,
+        "rating_realista": 9.3,
+        "tripulacion": 4,
+        "visibilidad": 141,
+        "peso": 55.0,
+        "blindaje_chasis": 93,
+        "blindaje_chasis_lateral": 70,
+        "blindaje_chasis_trasero": 40,
+        "blindaje_torreta": 130,
+        "blindaje_torreta_lateral": 76,
+        "blindaje_torreta_trasero": 51,
+        "velocidad_adelante_arcade": 53,
+        "velocidad_atras_arcade": 13,
+        "relacion_potencia_peso": 31.5,
+        "velocidad_adelante_realista": 48,
+        "velocidad_atras_realista": 11,
+        "relacion_potencia_peso_realista": 16.5,
+        "angulo_depresion": 9,
+        "angulo_elevacion": 19,
+        "recarga": 6.7,
+        "cadencia": 8.955223880597014,
+        "cargador": 1,
+        "municion_total": 57,
+        "rotacion_torreta_horizontal_arcade": 45.2,
+        "rotacion_torreta_vertical_arcade": 14.0,
+        "rotacion_torreta_horizontal_realista": 24.0,
+        "rotacion_torreta_vertical_realista": 4.0,
+        "armamento": {
+            "105 mm Sharir cannon": {
+                "municiones": [
+                    {
+                        "nombre": "M152",
+                        "tipo": "HEATFS",
+                        "penetracion_mm": [
+                            400,
+                            346,
+                            200,
+                            400,
+                            346,
+                            200,
+                            400,
+                            346,
+                            200,
+                            400,
+                            346,
+                            200,
+                            400,
+                            346,
+                            200,
+                            400,
+                            346,
+                            200
+                        ],
+                        "masa_total": 10500.0,
+                        "velocidad_bala": 1174,
+                        "masa_explosivo": 970.0
+                    },
+                    {
+                        "nombre": "M156",
+                        "tipo": "HESH",
+                        "penetracion_mm": [
+                            8,
+                            7,
+                            4,
+                            8,
+                            7,
+                            4,
+                            8,
+                            7,
+                            4,
+                            8,
+                            7,
+                            4,
+                            8,
+                            7,
+                            4,
+                            7,
+                            6,
+                            4
+                        ],
+                        "masa_total": 11400.0,
+                        "velocidad_bala": 731,
+                        "masa_explosivo": 2200.0
+                    },
+                    {
+                        "nombre": "M111",
+                        "tipo": "APFSDS",
+                        "penetracion_mm": [
+                            338,
+                            285,
+                            195,
+                            336,
+                            284,
+                            194,
+                            330,
+                            279,
+                            191,
+                            323,
+                            272,
+                            186,
+                            315,
+                            266,
+                            182,
+                            307,
+                            259,
+                            177
+                        ],
+                        "masa_total": 4200.0,
+                        "velocidad_bala": 1455,
+                        "masa_explosivo": null
+                    },
+                    {
+                        "nombre": "M416",
+                        "tipo": "Smoke",
+                        "penetracion_mm": [
+                            3,
+                            3,
+                            1,
+                            3,
+                            3,
+                            1,
+                            3,
+                            3,
+                            1,
+                            3,
+                            3,
+                            1,
+                            3,
+                            3,
+                            1,
+                            3,
+                            3,
+                            1
+                        ],
+                        "masa_total": 11600.0,
+                        "velocidad_bala": 732,
+                        "masa_explosivo": 50.0
+                    },
+                    {
+                        "nombre": "M426",
+                        "tipo": "APFSDS",
+                        "penetracion_mm": [
+                            430,
+                            363,
+                            249,
+                            428,
+                            361,
+                            248,
+                            420,
+                            355,
+                            243,
+                            411,
+                            347,
+                            237,
+                            401,
+                            338,
+                            232,
+                            391,
+                            330,
+                            226
+                        ],
+                        "masa_total": 4400.0,
+                        "velocidad_bala": 1455,
+                        "masa_explosivo": null
+                    }
+                ]
+            },
+            "12.7 mm M2HB machine gun (coaxial)": {
+                "municiones": [
+                    {
+                        "nombre": "Default",
+                        "tipo": "API-T/I/AP/API-T",
+                        "penetracion_mm": [
+                            31,
+                            23,
+                            12,
+                            29,
+                            21,
+                            11,
+                            21,
+                            16,
+                            8,
+                            14,
+                            12,
+                            6,
+                            9,
+                            8,
+                            4,
+                            6,
+                            6,
+                            3
+                        ],
+                        "masa_total": null,
+                        "masa_explosivo": null
+                    }
+                ]
+            },
+            "7.62 mm FN MAG 60-40 machine gun (coaxial)": {
+                "municiones": [
+                    {
+                        "nombre": "Default",
+                        "tipo": "AP/AP/T",
+                        "penetracion_mm": [
+                            13,
+                            10,
+                            5,
+                            12,
+                            9,
+                            5,
+                            7,
+                            6,
+                            3,
+                            3,
+                            3,
+                            1,
+                            2,
+                            1,
+                            1,
+                            0,
+                            0,
+                            0
+                        ],
+                        "masa_total": null,
+                        "masa_explosivo": null
+                    }
+                ]
+            },
+            "2 x 7.62 mm FN MAG 60-40 machine gun": {
+                "municiones": [
+                    {
+                        "nombre": "Default",
+                        "tipo": "AP/AP/T",
+                        "penetracion_mm": [
+                            13,
+                            10,
+                            5,
+                            12,
+                            9,
+                            5,
+                            7,
+                            6,
+                            3,
+                            3,
+                            3,
+                            1,
+                            2,
+                            1,
+                            1,
+                            0,
+                            0,
+                            0
+                        ],
+                        "masa_total": null,
+                        "masa_explosivo": null
+                    }
+                ]
+            }
+        }
     },
     {
-        "nombre": null,
-        "rol": null,
-        "nacion": null,
-        "rating_arcade": null,
-        "rating_realista": null
+        "nombre": "Merkava Mk.1B",
+        "imagen_local": "imagenes/Merkava_Mk.1B.jpg",
+        "rol": "Medium tank",
+        "nacion": "Israel",
+        "rating_arcade": 10.0,
+        "rating_realista": 10.0,
+        "tripulacion": 4,
+        "visibilidad": 103,
+        "peso": 61.0,
+        "blindaje_chasis": 90,
+        "blindaje_chasis_lateral": 50,
+        "blindaje_chasis_trasero": 30,
+        "blindaje_torreta": 65,
+        "blindaje_torreta_lateral": 65,
+        "blindaje_torreta_trasero": 65,
+        "velocidad_adelante_arcade": 60,
+        "velocidad_atras_arcade": 13,
+        "relacion_potencia_peso": 28.1,
+        "velocidad_adelante_realista": 54,
+        "velocidad_atras_realista": 11,
+        "relacion_potencia_peso_realista": 14.8,
+        "angulo_depresion": 8,
+        "angulo_elevacion": 20,
+        "recarga": 6.7,
+        "cadencia": 8.955223880597014,
+        "cargador": 1,
+        "municion_total": 54,
+        "rotacion_torreta_horizontal_arcade": 75.3,
+        "rotacion_torreta_vertical_arcade": 35.0,
+        "rotacion_torreta_horizontal_realista": 40.0,
+        "rotacion_torreta_vertical_realista": 10.0,
+        "armamento": {
+            "105 mm Sharir cannon": {
+                "municiones": [
+                    {
+                        "nombre": "M152",
+                        "tipo": "HEATFS",
+                        "penetracion_mm": [
+                            400,
+                            346,
+                            200,
+                            400,
+                            346,
+                            200,
+                            400,
+                            346,
+                            200,
+                            400,
+                            346,
+                            200,
+                            400,
+                            346,
+                            200,
+                            400,
+                            346,
+                            200
+                        ],
+                        "masa_total": 10500.0,
+                        "velocidad_bala": 1174,
+                        "masa_explosivo": 970.0
+                    },
+                    {
+                        "nombre": "M156",
+                        "tipo": "HESH",
+                        "penetracion_mm": [
+                            8,
+                            7,
+                            4,
+                            8,
+                            7,
+                            4,
+                            8,
+                            7,
+                            4,
+                            8,
+                            7,
+                            4,
+                            8,
+                            7,
+                            4,
+                            7,
+                            6,
+                            4
+                        ],
+                        "masa_total": 11400.0,
+                        "velocidad_bala": 731,
+                        "masa_explosivo": 2200.0
+                    },
+                    {
+                        "nombre": "M111",
+                        "tipo": "APFSDS",
+                        "penetracion_mm": [
+                            338,
+                            285,
+                            195,
+                            336,
+                            284,
+                            194,
+                            330,
+                            279,
+                            191,
+                            323,
+                            272,
+                            186,
+                            315,
+                            266,
+                            182,
+                            307,
+                            259,
+                            177
+                        ],
+                        "masa_total": 4200.0,
+                        "velocidad_bala": 1455,
+                        "masa_explosivo": null
+                    },
+                    {
+                        "nombre": "M416",
+                        "tipo": "Smoke",
+                        "penetracion_mm": [
+                            3,
+                            3,
+                            1,
+                            3,
+                            3,
+                            1,
+                            3,
+                            3,
+                            1,
+                            3,
+                            3,
+                            1,
+                            3,
+                            3,
+                            1,
+                            3,
+                            3,
+                            1
+                        ],
+                        "masa_total": 11600.0,
+                        "velocidad_bala": 732,
+                        "masa_explosivo": 50.0
+                    },
+                    {
+                        "nombre": "M413",
+                        "tipo": "APFSDS",
+                        "penetracion_mm": [
+                            421,
+                            355,
+                            243,
+                            419,
+                            353,
+                            242,
+                            411,
+                            347,
+                            238,
+                            401,
+                            338,
+                            232,
+                            391,
+                            330,
+                            226,
+                            381,
+                            322,
+                            220
+                        ],
+                        "masa_total": 3800.0,
+                        "velocidad_bala": 1455,
+                        "masa_explosivo": null
+                    }
+                ]
+            },
+            "12.7 mm M2HB machine gun (coaxial)": {
+                "municiones": [
+                    {
+                        "nombre": "Default",
+                        "tipo": "API-T/I/AP/API-T",
+                        "penetracion_mm": [
+                            31,
+                            23,
+                            12,
+                            29,
+                            21,
+                            11,
+                            21,
+                            16,
+                            8,
+                            14,
+                            12,
+                            6,
+                            9,
+                            8,
+                            4,
+                            6,
+                            6,
+                            3
+                        ],
+                        "masa_total": null,
+                        "masa_explosivo": null
+                    }
+                ]
+            },
+            "7.62 mm FN MAG 60-40 machine gun (coaxial)": {
+                "municiones": [
+                    {
+                        "nombre": "Default",
+                        "tipo": "AP/AP/T",
+                        "penetracion_mm": [
+                            13,
+                            10,
+                            5,
+                            12,
+                            9,
+                            5,
+                            7,
+                            6,
+                            3,
+                            3,
+                            3,
+                            1,
+                            2,
+                            1,
+                            1,
+                            0,
+                            0,
+                            0
+                        ],
+                        "masa_total": null,
+                        "masa_explosivo": null
+                    }
+                ]
+            },
+            "2 x 7.62 mm FN MAG 60-40 machine gun": {
+                "municiones": [
+                    {
+                        "nombre": "Default",
+                        "tipo": "AP/AP/T",
+                        "penetracion_mm": [
+                            13,
+                            10,
+                            5,
+                            12,
+                            9,
+                            5,
+                            7,
+                            6,
+                            3,
+                            3,
+                            3,
+                            1,
+                            2,
+                            1,
+                            1,
+                            0,
+                            0,
+                            0
+                        ],
+                        "masa_total": null,
+                        "masa_explosivo": null
+                    }
+                ]
+            }
+        }
     },
     {
-        "nombre": null,
-        "rol": null,
-        "nacion": null,
-        "rating_arcade": null,
-        "rating_realista": null
+        "nombre": "Merkava Mk.2B",
+        "imagen_local": "imagenes/Merkava_Mk.2B.jpg",
+        "rol": "Medium tank",
+        "nacion": "Israel",
+        "rating_arcade": 10.0,
+        "rating_realista": 10.0,
+        "tripulacion": 4,
+        "visibilidad": 103,
+        "peso": 63.0,
+        "blindaje_chasis": 90,
+        "blindaje_chasis_lateral": 50,
+        "blindaje_chasis_trasero": 30,
+        "blindaje_torreta": 65,
+        "blindaje_torreta_lateral": 65,
+        "blindaje_torreta_trasero": 65,
+        "velocidad_adelante_arcade": 60,
+        "velocidad_atras_arcade": 26,
+        "relacion_potencia_peso": 27.3,
+        "velocidad_adelante_realista": 54,
+        "velocidad_atras_realista": 23,
+        "relacion_potencia_peso_realista": 14.3,
+        "angulo_depresion": 8,
+        "angulo_elevacion": 20,
+        "recarga": 6.7,
+        "cadencia": 8.955223880597014,
+        "cargador": 1,
+        "municion_total": 54,
+        "rotacion_torreta_horizontal_arcade": 75.3,
+        "rotacion_torreta_vertical_arcade": 35.0,
+        "rotacion_torreta_horizontal_realista": 40.0,
+        "rotacion_torreta_vertical_realista": 10.0,
+        "armamento": {
+            "105 mm Sharir cannon": {
+                "municiones": [
+                    {
+                        "nombre": "M152",
+                        "tipo": "HEATFS",
+                        "penetracion_mm": [
+                            400,
+                            346,
+                            200,
+                            400,
+                            346,
+                            200,
+                            400,
+                            346,
+                            200,
+                            400,
+                            346,
+                            200,
+                            400,
+                            346,
+                            200,
+                            400,
+                            346,
+                            200
+                        ],
+                        "masa_total": 10500.0,
+                        "velocidad_bala": 1174,
+                        "masa_explosivo": 970.0
+                    },
+                    {
+                        "nombre": "M156",
+                        "tipo": "HESH",
+                        "penetracion_mm": [
+                            8,
+                            7,
+                            4,
+                            8,
+                            7,
+                            4,
+                            8,
+                            7,
+                            4,
+                            8,
+                            7,
+                            4,
+                            8,
+                            7,
+                            4,
+                            7,
+                            6,
+                            4
+                        ],
+                        "masa_total": 11400.0,
+                        "velocidad_bala": 731,
+                        "masa_explosivo": 2200.0
+                    },
+                    {
+                        "nombre": "M111",
+                        "tipo": "APFSDS",
+                        "penetracion_mm": [
+                            338,
+                            285,
+                            195,
+                            336,
+                            284,
+                            194,
+                            330,
+                            279,
+                            191,
+                            323,
+                            272,
+                            186,
+                            315,
+                            266,
+                            182,
+                            307,
+                            259,
+                            177
+                        ],
+                        "masa_total": 4200.0,
+                        "velocidad_bala": 1455,
+                        "masa_explosivo": null
+                    },
+                    {
+                        "nombre": "M416",
+                        "tipo": "Smoke",
+                        "penetracion_mm": [
+                            3,
+                            3,
+                            1,
+                            3,
+                            3,
+                            1,
+                            3,
+                            3,
+                            1,
+                            3,
+                            3,
+                            1,
+                            3,
+                            3,
+                            1,
+                            3,
+                            3,
+                            1
+                        ],
+                        "masa_total": 11600.0,
+                        "velocidad_bala": 732,
+                        "masa_explosivo": 50.0
+                    },
+                    {
+                        "nombre": "M413",
+                        "tipo": "APFSDS",
+                        "penetracion_mm": [
+                            421,
+                            355,
+                            243,
+                            419,
+                            353,
+                            242,
+                            411,
+                            347,
+                            238,
+                            401,
+                            338,
+                            232,
+                            391,
+                            330,
+                            226,
+                            381,
+                            322,
+                            220
+                        ],
+                        "masa_total": 3800.0,
+                        "velocidad_bala": 1455,
+                        "masa_explosivo": null
+                    }
+                ]
+            },
+            "7.62 mm FN MAG 60-40 machine gun (coaxial)": {
+                "municiones": [
+                    {
+                        "nombre": "Default",
+                        "tipo": "AP/AP/T",
+                        "penetracion_mm": [
+                            13,
+                            10,
+                            5,
+                            12,
+                            9,
+                            5,
+                            7,
+                            6,
+                            3,
+                            3,
+                            3,
+                            1,
+                            2,
+                            1,
+                            1,
+                            0,
+                            0,
+                            0
+                        ],
+                        "masa_total": null,
+                        "masa_explosivo": null
+                    }
+                ]
+            },
+            "2 x 7.62 mm FN MAG 60-40 machine gun": {
+                "municiones": [
+                    {
+                        "nombre": "Default",
+                        "tipo": "AP/AP/T",
+                        "penetracion_mm": [
+                            13,
+                            10,
+                            5,
+                            12,
+                            9,
+                            5,
+                            7,
+                            6,
+                            3,
+                            3,
+                            3,
+                            1,
+                            2,
+                            1,
+                            1,
+                            0,
+                            0,
+                            0
+                        ],
+                        "masa_total": null,
+                        "masa_explosivo": null
+                    }
+                ]
+            }
+        }
     },
     {
-        "nombre": null,
-        "rol": null,
-        "nacion": null,
-        "rating_arcade": null,
-        "rating_realista": null
+        "nombre": "Sho't Kal Dalet",
+        "imagen_local": "imagenes/Sho't_Kal_Dalet.jpg",
+        "rol": "Medium tank",
+        "nacion": "Israel",
+        "rating_arcade": 9.0,
+        "rating_realista": 9.0,
+        "tripulacion": 4,
+        "visibilidad": 119,
+        "peso": 54.0,
+        "blindaje_chasis": 76,
+        "blindaje_chasis_lateral": 51,
+        "blindaje_chasis_trasero": 38,
+        "blindaje_torreta": 152,
+        "blindaje_torreta_lateral": 89,
+        "blindaje_torreta_trasero": 89,
+        "velocidad_adelante_arcade": 53,
+        "velocidad_atras_arcade": 13,
+        "relacion_potencia_peso": 26.5,
+        "velocidad_adelante_realista": 48,
+        "velocidad_atras_realista": 11,
+        "relacion_potencia_peso_realista": 13.9,
+        "angulo_depresion": 10,
+        "angulo_elevacion": 18,
+        "recarga": 6.7,
+        "cadencia": 8.955223880597014,
+        "cargador": 1,
+        "municion_total": 72,
+        "rotacion_torreta_horizontal_arcade": 45.2,
+        "rotacion_torreta_vertical_arcade": 21.0,
+        "rotacion_torreta_horizontal_realista": 24.0,
+        "rotacion_torreta_vertical_realista": 6.0,
+        "armamento": {
+            "105 mm Sharir cannon": {
+                "municiones": [
+                    {
+                        "nombre": "M152",
+                        "tipo": "HEATFS",
+                        "penetracion_mm": [
+                            400,
+                            346,
+                            200,
+                            400,
+                            346,
+                            200,
+                            400,
+                            346,
+                            200,
+                            400,
+                            346,
+                            200,
+                            400,
+                            346,
+                            200,
+                            400,
+                            346,
+                            200
+                        ],
+                        "masa_total": 10500.0,
+                        "velocidad_bala": 1174,
+                        "masa_explosivo": 970.0
+                    },
+                    {
+                        "nombre": "M156",
+                        "tipo": "HESH",
+                        "penetracion_mm": [
+                            8,
+                            7,
+                            4,
+                            8,
+                            7,
+                            4,
+                            8,
+                            7,
+                            4,
+                            8,
+                            7,
+                            4,
+                            8,
+                            7,
+                            4,
+                            7,
+                            6,
+                            4
+                        ],
+                        "masa_total": 11400.0,
+                        "velocidad_bala": 731,
+                        "masa_explosivo": 2200.0
+                    },
+                    {
+                        "nombre": "M111",
+                        "tipo": "APFSDS",
+                        "penetracion_mm": [
+                            338,
+                            285,
+                            195,
+                            336,
+                            284,
+                            194,
+                            330,
+                            279,
+                            191,
+                            323,
+                            272,
+                            186,
+                            315,
+                            266,
+                            182,
+                            307,
+                            259,
+                            177
+                        ],
+                        "masa_total": 4200.0,
+                        "velocidad_bala": 1455,
+                        "masa_explosivo": null
+                    },
+                    {
+                        "nombre": "M416",
+                        "tipo": "Smoke",
+                        "penetracion_mm": [
+                            3,
+                            3,
+                            1,
+                            3,
+                            3,
+                            1,
+                            3,
+                            3,
+                            1,
+                            3,
+                            3,
+                            1,
+                            3,
+                            3,
+                            1,
+                            3,
+                            3,
+                            1
+                        ],
+                        "masa_total": 11600.0,
+                        "velocidad_bala": 732,
+                        "masa_explosivo": 50.0
+                    }
+                ]
+            },
+            "12.7 mm M2HB machine gun (coaxial)": {
+                "municiones": [
+                    {
+                        "nombre": "Default",
+                        "tipo": "API-T/I/AP/API-T",
+                        "penetracion_mm": [
+                            31,
+                            23,
+                            12,
+                            29,
+                            21,
+                            11,
+                            21,
+                            16,
+                            8,
+                            14,
+                            12,
+                            6,
+                            9,
+                            8,
+                            4,
+                            6,
+                            6,
+                            3
+                        ],
+                        "masa_total": null,
+                        "masa_explosivo": null
+                    }
+                ]
+            },
+            "7.62 mm FN MAG 60-40 machine gun (coaxial)": {
+                "municiones": [
+                    {
+                        "nombre": "Default",
+                        "tipo": "AP/AP/T",
+                        "penetracion_mm": [
+                            13,
+                            10,
+                            5,
+                            12,
+                            9,
+                            5,
+                            7,
+                            6,
+                            3,
+                            3,
+                            3,
+                            1,
+                            2,
+                            1,
+                            1,
+                            0,
+                            0,
+                            0
+                        ],
+                        "masa_total": null,
+                        "masa_explosivo": null
+                    }
+                ]
+            },
+            "2 x 7.62 mm FN MAG 60-40 machine gun": {
+                "municiones": [
+                    {
+                        "nombre": "Default",
+                        "tipo": "AP/AP/T",
+                        "penetracion_mm": [
+                            13,
+                            10,
+                            5,
+                            12,
+                            9,
+                            5,
+                            7,
+                            6,
+                            3,
+                            3,
+                            3,
+                            1,
+                            2,
+                            1,
+                            1,
+                            0,
+                            0,
+                            0
+                        ],
+                        "masa_total": null,
+                        "masa_explosivo": null
+                    }
+                ]
+            }
+        }
     },
     {
-        "nombre": null,
-        "rol": null,
-        "nacion": null,
-        "rating_arcade": null,
-        "rating_realista": null
+        "nombre": "Magach 6B Gal",
+        "imagen_local": "imagenes/Magach_6B_Gal.jpg",
+        "rol": "Medium tank",
+        "nacion": "Israel",
+        "rating_arcade": 9.3,
+        "rating_realista": 9.3,
+        "tripulacion": 4,
+        "visibilidad": 141,
+        "peso": 53.2,
+        "blindaje_chasis": 108,
+        "blindaje_chasis_lateral": 70,
+        "blindaje_chasis_trasero": 40,
+        "blindaje_torreta": 230,
+        "blindaje_torreta_lateral": 49,
+        "blindaje_torreta_trasero": 57,
+        "velocidad_adelante_arcade": 53,
+        "velocidad_atras_arcade": 13,
+        "relacion_potencia_peso": 26.9,
+        "velocidad_adelante_realista": 48,
+        "velocidad_atras_realista": 11,
+        "relacion_potencia_peso_realista": 14.1,
+        "angulo_depresion": 10,
+        "angulo_elevacion": 20,
+        "recarga": 6.7,
+        "cadencia": 8.955223880597014,
+        "cargador": 1,
+        "municion_total": 63,
+        "rotacion_torreta_horizontal_arcade": 42.4,
+        "rotacion_torreta_vertical_arcade": 14.0,
+        "rotacion_torreta_horizontal_realista": 22.5,
+        "rotacion_torreta_vertical_realista": 4.0,
+        "armamento": {
+            "105 mm Sharir cannon": {
+                "municiones": [
+                    {
+                        "nombre": "M152",
+                        "tipo": "HEATFS",
+                        "penetracion_mm": [
+                            400,
+                            346,
+                            200,
+                            400,
+                            346,
+                            200,
+                            400,
+                            346,
+                            200,
+                            400,
+                            346,
+                            200,
+                            400,
+                            346,
+                            200,
+                            400,
+                            346,
+                            200
+                        ],
+                        "masa_total": 10500.0,
+                        "velocidad_bala": 1174,
+                        "masa_explosivo": 970.0
+                    },
+                    {
+                        "nombre": "M156",
+                        "tipo": "HESH",
+                        "penetracion_mm": [
+                            8,
+                            7,
+                            4,
+                            8,
+                            7,
+                            4,
+                            8,
+                            7,
+                            4,
+                            8,
+                            7,
+                            4,
+                            8,
+                            7,
+                            4,
+                            7,
+                            6,
+                            4
+                        ],
+                        "masa_total": 11400.0,
+                        "velocidad_bala": 731,
+                        "masa_explosivo": 2200.0
+                    },
+                    {
+                        "nombre": "M111",
+                        "tipo": "APFSDS",
+                        "penetracion_mm": [
+                            338,
+                            285,
+                            195,
+                            336,
+                            284,
+                            194,
+                            330,
+                            279,
+                            191,
+                            323,
+                            272,
+                            186,
+                            315,
+                            266,
+                            182,
+                            307,
+                            259,
+                            177
+                        ],
+                        "masa_total": 4200.0,
+                        "velocidad_bala": 1455,
+                        "masa_explosivo": null
+                    },
+                    {
+                        "nombre": "M416",
+                        "tipo": "Smoke",
+                        "penetracion_mm": [
+                            3,
+                            3,
+                            1,
+                            3,
+                            3,
+                            1,
+                            3,
+                            3,
+                            1,
+                            3,
+                            3,
+                            1,
+                            3,
+                            3,
+                            1,
+                            3,
+                            3,
+                            1
+                        ],
+                        "masa_total": 11600.0,
+                        "velocidad_bala": 732,
+                        "masa_explosivo": 50.0
+                    },
+                    {
+                        "nombre": "M426",
+                        "tipo": "APFSDS",
+                        "penetracion_mm": [
+                            430,
+                            363,
+                            249,
+                            428,
+                            361,
+                            248,
+                            420,
+                            355,
+                            243,
+                            411,
+                            347,
+                            237,
+                            401,
+                            338,
+                            232,
+                            391,
+                            330,
+                            226
+                        ],
+                        "masa_total": 4400.0,
+                        "velocidad_bala": 1455,
+                        "masa_explosivo": null
+                    }
+                ]
+            },
+            "12.7 mm M2HB machine gun (coaxial)": {
+                "municiones": [
+                    {
+                        "nombre": "Default",
+                        "tipo": "API-T/I/AP/API-T",
+                        "penetracion_mm": [
+                            31,
+                            23,
+                            12,
+                            29,
+                            21,
+                            11,
+                            21,
+                            16,
+                            8,
+                            14,
+                            12,
+                            6,
+                            9,
+                            8,
+                            4,
+                            6,
+                            6,
+                            3
+                        ],
+                        "masa_total": null,
+                        "masa_explosivo": null
+                    }
+                ]
+            },
+            "7.62 mm FN MAG 60-40 machine gun (coaxial)": {
+                "municiones": [
+                    {
+                        "nombre": "Default",
+                        "tipo": "AP/AP/T",
+                        "penetracion_mm": [
+                            13,
+                            10,
+                            5,
+                            12,
+                            9,
+                            5,
+                            7,
+                            6,
+                            3,
+                            3,
+                            3,
+                            1,
+                            2,
+                            1,
+                            1,
+                            0,
+                            0,
+                            0
+                        ],
+                        "masa_total": null,
+                        "masa_explosivo": null
+                    }
+                ]
+            },
+            "2 x 7.62 mm FN MAG 60-40 machine gun": {
+                "municiones": [
+                    {
+                        "nombre": "Default",
+                        "tipo": "AP/AP/T",
+                        "penetracion_mm": [
+                            13,
+                            10,
+                            5,
+                            12,
+                            9,
+                            5,
+                            7,
+                            6,
+                            3,
+                            3,
+                            3,
+                            1,
+                            2,
+                            1,
+                            1,
+                            0,
+                            0,
+                            0
+                        ],
+                        "masa_total": null,
+                        "masa_explosivo": null
+                    }
+                ]
+            }
+        }
     },
     {
-        "nombre": null,
-        "rol": null,
-        "nacion": null,
-        "rating_arcade": null,
-        "rating_realista": null
+        "nombre": "Merkava Mk.2D",
+        "imagen_local": "imagenes/Merkava_Mk.2D.jpg",
+        "rol": "Medium tank",
+        "nacion": "Israel",
+        "rating_arcade": 10.3,
+        "rating_realista": 10.3,
+        "tripulacion": 4,
+        "visibilidad": 103,
+        "peso": 66.0,
+        "blindaje_chasis": 90,
+        "blindaje_chasis_lateral": 50,
+        "blindaje_chasis_trasero": 30,
+        "blindaje_torreta": 65,
+        "blindaje_torreta_lateral": 65,
+        "blindaje_torreta_trasero": 65,
+        "velocidad_adelante_arcade": 60,
+        "velocidad_atras_arcade": 26,
+        "relacion_potencia_peso": 26.0,
+        "velocidad_adelante_realista": 54,
+        "velocidad_atras_realista": 23,
+        "relacion_potencia_peso_realista": 13.6,
+        "angulo_depresion": 8,
+        "angulo_elevacion": 20,
+        "recarga": 6.7,
+        "cadencia": 8.955223880597014,
+        "cargador": 1,
+        "municion_total": 54,
+        "rotacion_torreta_horizontal_arcade": 75.3,
+        "rotacion_torreta_vertical_arcade": 35.0,
+        "rotacion_torreta_horizontal_realista": 40.0,
+        "rotacion_torreta_vertical_realista": 10.0,
+        "armamento": {
+            "105 mm Sharir cannon": {
+                "municiones": [
+                    {
+                        "nombre": "M152",
+                        "tipo": "HEATFS",
+                        "penetracion_mm": [
+                            400,
+                            346,
+                            200,
+                            400,
+                            346,
+                            200,
+                            400,
+                            346,
+                            200,
+                            400,
+                            346,
+                            200,
+                            400,
+                            346,
+                            200,
+                            400,
+                            346,
+                            200
+                        ],
+                        "masa_total": 10500.0,
+                        "velocidad_bala": 1174,
+                        "masa_explosivo": 970.0
+                    },
+                    {
+                        "nombre": "M156",
+                        "tipo": "HESH",
+                        "penetracion_mm": [
+                            8,
+                            7,
+                            4,
+                            8,
+                            7,
+                            4,
+                            8,
+                            7,
+                            4,
+                            8,
+                            7,
+                            4,
+                            8,
+                            7,
+                            4,
+                            7,
+                            6,
+                            4
+                        ],
+                        "masa_total": 11400.0,
+                        "velocidad_bala": 731,
+                        "masa_explosivo": 2200.0
+                    },
+                    {
+                        "nombre": "M111",
+                        "tipo": "APFSDS",
+                        "penetracion_mm": [
+                            338,
+                            285,
+                            195,
+                            336,
+                            284,
+                            194,
+                            330,
+                            279,
+                            191,
+                            323,
+                            272,
+                            186,
+                            315,
+                            266,
+                            182,
+                            307,
+                            259,
+                            177
+                        ],
+                        "masa_total": 4200.0,
+                        "velocidad_bala": 1455,
+                        "masa_explosivo": null
+                    },
+                    {
+                        "nombre": "M416",
+                        "tipo": "Smoke",
+                        "penetracion_mm": [
+                            3,
+                            3,
+                            1,
+                            3,
+                            3,
+                            1,
+                            3,
+                            3,
+                            1,
+                            3,
+                            3,
+                            1,
+                            3,
+                            3,
+                            1,
+                            3,
+                            3,
+                            1
+                        ],
+                        "masa_total": 11600.0,
+                        "velocidad_bala": 732,
+                        "masa_explosivo": 50.0
+                    },
+                    {
+                        "nombre": "M426",
+                        "tipo": "APFSDS",
+                        "penetracion_mm": [
+                            430,
+                            363,
+                            249,
+                            428,
+                            361,
+                            248,
+                            420,
+                            355,
+                            243,
+                            411,
+                            347,
+                            237,
+                            401,
+                            338,
+                            232,
+                            391,
+                            330,
+                            226
+                        ],
+                        "masa_total": 4400.0,
+                        "velocidad_bala": 1455,
+                        "masa_explosivo": null
+                    }
+                ]
+            },
+            "12.7 mm M2HB machine gun (coaxial)": {
+                "municiones": [
+                    {
+                        "nombre": "Default",
+                        "tipo": "API-T/I/AP/API-T",
+                        "penetracion_mm": [
+                            31,
+                            23,
+                            12,
+                            29,
+                            21,
+                            11,
+                            21,
+                            16,
+                            8,
+                            14,
+                            12,
+                            6,
+                            9,
+                            8,
+                            4,
+                            6,
+                            6,
+                            3
+                        ],
+                        "masa_total": null,
+                        "masa_explosivo": null
+                    }
+                ]
+            },
+            "7.62 mm FN MAG 60-40 machine gun (coaxial)": {
+                "municiones": [
+                    {
+                        "nombre": "Default",
+                        "tipo": "AP/AP/T",
+                        "penetracion_mm": [
+                            13,
+                            10,
+                            5,
+                            12,
+                            9,
+                            5,
+                            7,
+                            6,
+                            3,
+                            3,
+                            3,
+                            1,
+                            2,
+                            1,
+                            1,
+                            0,
+                            0,
+                            0
+                        ],
+                        "masa_total": null,
+                        "masa_explosivo": null
+                    }
+                ]
+            },
+            "2 x 7.62 mm FN MAG 60-40 machine gun": {
+                "municiones": [
+                    {
+                        "nombre": "Default",
+                        "tipo": "AP/AP/T",
+                        "penetracion_mm": [
+                            13,
+                            10,
+                            5,
+                            12,
+                            9,
+                            5,
+                            7,
+                            6,
+                            3,
+                            3,
+                            3,
+                            1,
+                            2,
+                            1,
+                            1,
+                            0,
+                            0,
+                            0
+                        ],
+                        "masa_total": null,
+                        "masa_explosivo": null
+                    }
+                ]
+            }
+        }
     },
     {
         "nombre": "Sabra Mk.I",
