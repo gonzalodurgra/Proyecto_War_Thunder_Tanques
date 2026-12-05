@@ -7135,28 +7135,10 @@
                     {
                         "nombre": "Default",
                         "tipo": "API-T/I/AP/API-T",
-                        "penetracion_mm": [
-                            31,
-                            23,
-                            12,
-                            29,
-                            21,
-                            11,
-                            21,
-                            16,
-                            8,
-                            14,
-                            12,
-                            6,
-                            9,
-                            8,
-                            4,
-                            6,
-                            6,
-                            3
-                        ],
+                        "penetracion_mm": [],
+                        "masa_explosivo": null,
                         "masa_total": null,
-                        "masa_explosivo": null
+                        "velocidad_bala": null
                     }
                 ]
             },
@@ -18553,28 +18535,10 @@
                     {
                         "nombre": "Default",
                         "tipo": "API-T/I/AP/API-T",
-                        "penetracion_mm": [
-                            31,
-                            23,
-                            12,
-                            29,
-                            21,
-                            11,
-                            21,
-                            16,
-                            8,
-                            14,
-                            12,
-                            6,
-                            9,
-                            8,
-                            4,
-                            6,
-                            6,
-                            3
-                        ],
+                        "penetracion_mm": [],
+                        "masa_explosivo": null,
                         "masa_total": null,
-                        "masa_explosivo": null
+                        "velocidad_bala": null
                     }
                 ]
             },
@@ -26492,28 +26456,10 @@
                     {
                         "nombre": "Default",
                         "tipo": "API-T/I/AP/API-T",
-                        "penetracion_mm": [
-                            31,
-                            23,
-                            12,
-                            29,
-                            21,
-                            11,
-                            21,
-                            16,
-                            8,
-                            14,
-                            12,
-                            6,
-                            9,
-                            8,
-                            4,
-                            6,
-                            6,
-                            3
-                        ],
+                        "penetracion_mm": [],
+                        "masa_explosivo": null,
                         "masa_total": null,
-                        "masa_explosivo": null
+                        "velocidad_bala": null
                     }
                 ]
             },
@@ -69278,34 +69224,110 @@
                     {
                         "nombre": "BR-240",
                         "tipo": "APHEBC",
-                        "penetracion_mm": [],
-                        "masa_explosivo": null,
-                        "masa_total": null,
-                        "velocidad_bala": null
+                        "penetracion_mm": [
+                            70,
+                            59,
+                            30,
+                            67,
+                            57,
+                            30,
+                            58,
+                            50,
+                            28,
+                            47,
+                            41,
+                            25,
+                            39,
+                            35,
+                            23,
+                            32,
+                            29,
+                            21
+                        ],
+                        "masa_total": 1400.0,
+                        "velocidad_bala": 760,
+                        "masa_explosivo": 19.0
                     },
                     {
                         "nombre": "O-240",
                         "tipo": "HE",
-                        "penetracion_mm": [],
-                        "masa_explosivo": null,
-                        "masa_total": null,
-                        "velocidad_bala": null
+                        "penetracion_mm": [
+                            4,
+                            4,
+                            2,
+                            4,
+                            4,
+                            2,
+                            3,
+                            3,
+                            1,
+                            3,
+                            3,
+                            1,
+                            2,
+                            2,
+                            1,
+                            2,
+                            2,
+                            1
+                        ],
+                        "masa_total": 2100.0,
+                        "velocidad_bala": 335,
+                        "masa_explosivo": 118.0
                     },
                     {
                         "nombre": "BR-240SP",
                         "tipo": "APBC",
-                        "penetracion_mm": [],
-                        "masa_explosivo": null,
-                        "masa_total": null,
-                        "velocidad_bala": null
+                        "penetracion_mm": [
+                            73,
+                            57,
+                            29,
+                            70,
+                            55,
+                            28,
+                            60,
+                            49,
+                            24,
+                            50,
+                            42,
+                            21,
+                            41,
+                            35,
+                            17,
+                            34,
+                            30,
+                            14
+                        ],
+                        "masa_total": 1400.0,
+                        "velocidad_bala": 757,
+                        "masa_explosivo": null
                     },
                     {
                         "nombre": "BR-240P",
                         "tipo": "APCR",
-                        "penetracion_mm": [],
-                        "masa_explosivo": null,
-                        "masa_total": null,
-                        "velocidad_bala": null
+                        "penetracion_mm": [
+                            94,
+                            70,
+                            21,
+                            87,
+                            65,
+                            20,
+                            64,
+                            47,
+                            15,
+                            43,
+                            32,
+                            10,
+                            29,
+                            22,
+                            7,
+                            20,
+                            15,
+                            4
+                        ],
+                        "masa_total": 850.0,
+                        "velocidad_bala": 985,
+                        "masa_explosivo": null
                     }
                 ]
             },
@@ -132247,28 +132269,10 @@
                     {
                         "nombre": "Default",
                         "tipo": "API-T/I/AP/API-T",
-                        "penetracion_mm": [
-                            31,
-                            23,
-                            12,
-                            29,
-                            21,
-                            11,
-                            21,
-                            16,
-                            8,
-                            14,
-                            12,
-                            6,
-                            9,
-                            8,
-                            4,
-                            6,
-                            6,
-                            3
-                        ],
+                        "penetracion_mm": [],
+                        "masa_explosivo": null,
                         "masa_total": null,
-                        "masa_explosivo": null
+                        "velocidad_bala": null
                     }
                 ]
             },
