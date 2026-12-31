@@ -33523,9 +33523,31 @@
                     {
                         "nombre": "M830A1",
                         "tipo": "HEAT MP",
-                        "penetracion_mm": [],
-                        "masa_total": null,
-                        "masa_explosivo": null
+                        "penetracion_mm": [
+                            350,
+                            303,
+                            175,
+                            350,
+                            303,
+                            175,
+                            350,
+                            303,
+                            175,
+                            350,
+                            303,
+                            175,
+                            350,
+                            303,
+                            175,
+                            350,
+                            303,
+                            175
+                        ],
+                        "masa_total": 11400.0,
+                        "velocidad_bala": 1410,
+                        "masa_explosivo": 966.0,
+                        "retraso_espoleta": 0.05,
+                        "sensibilidad_espoleta": 0.1
                     },
                     {
                         "nombre": "M829A2",
@@ -156751,10 +156773,28 @@
                     {
                         "nombre": "Default",
                         "tipo": "API-T/I/AP/API-T",
-                        "penetracion_mm": [],
-                        "masa_explosivo": null,
+                        "penetracion_mm": [
+                            31,
+                            23,
+                            12,
+                            29,
+                            21,
+                            11,
+                            21,
+                            16,
+                            8,
+                            14,
+                            12,
+                            6,
+                            9,
+                            8,
+                            4,
+                            6,
+                            6,
+                            3
+                        ],
                         "masa_total": null,
-                        "velocidad_bala": null
+                        "masa_explosivo": null
                     }
                 ]
             },
@@ -163669,28 +163709,10 @@
                     {
                         "nombre": "Default",
                         "tipo": "AP/T",
-                        "penetracion_mm": [
-                            13,
-                            10,
-                            5,
-                            12,
-                            9,
-                            5,
-                            7,
-                            6,
-                            3,
-                            3,
-                            3,
-                            1,
-                            2,
-                            1,
-                            1,
-                            0,
-                            0,
-                            0
-                        ],
+                        "penetracion_mm": [],
+                        "masa_explosivo": null,
                         "masa_total": null,
-                        "masa_explosivo": null
+                        "velocidad_bala": null
                     }
                 ]
             },
@@ -163886,10 +163908,28 @@
                     {
                         "nombre": "Default",
                         "tipo": "AP/T",
-                        "penetracion_mm": [],
-                        "masa_explosivo": null,
+                        "penetracion_mm": [
+                            13,
+                            10,
+                            5,
+                            12,
+                            9,
+                            5,
+                            7,
+                            6,
+                            3,
+                            3,
+                            3,
+                            1,
+                            2,
+                            1,
+                            1,
+                            0,
+                            0,
+                            0
+                        ],
                         "masa_total": null,
-                        "velocidad_bala": null
+                        "masa_explosivo": null
                     }
                 ]
             },
